@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EnableRDPForPTH.vcxproj" Id="e7b12d7c-744f-4cf0-b1ad-50fff6410b25" />
+</Solution>
